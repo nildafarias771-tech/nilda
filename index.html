@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nilda Variedades</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Botão do WhatsApp -->
+    <a href="https://wa.me/5591983668662?text=Olá,%20gostaria%20de%20informações%20sobre%20seus%20produtos%20de%20beleza%20e%20jóias" class="whatsapp-button" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Nilda</h1>
+                <p>moda fashion</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                    <li>
+                        <a href="carrinho.html" class="carrinho-link">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="carrinho-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Banner Principal -->
+    <section class="hero">
+        <div class="container">
+            <h2>Realce Sua Beleza Natural</h2>
+            <p>Produtos de beleza premium e jóias exclusivas para valorizar seu estilo</p>
+            <a href="produtos.html" class="btn">Ver Produtos</a>
+        </div>
+    </section>
+
+    <!-- Destaques -->
+    <section class="destaques">
+        <div class="container">
+            <h2>Produtos em Destaque</h2>
+            <div class="produtos-grid">
+                <!-- Produto 1 -->
+                <div class="produto-card">
+                    <img src="imagens/cordao2.jpg" alt="Colar de Pérolas">
+                    <h3>Cordão de Ouro</h3>
+                    <p class="preco">R$ 299,90</p>
+                    <button class="btn btn-adicionar-carrinho" data-produto="Cordão de Ouro" data-preco="299.90" data-imagem="assets/images/colar.jpg">Adicionar ao Carrinho</button>
+                </div>
+                <!-- Produto 2 -->
+                <div class="produto-card">
+                    <img src="imagens/" alt="Kit Maquiagem Profissional">
+                    <h3>Pingentes Romanel</h3>
+                    <p class="preco">R$ 199,90</p>
+                    <button class="btn btn-adicionar-carrinho" data-produto="Pingentes Romanel" data-preco="199.90" data-imagem="assets/images/kit-maquiagem.jpg">Adicionar ao Carrinho</button>
+                </div>
+                <!-- Produto 3 -->
+                <div class="produto-card">
+                    <img src="imagens/pulseira.jpg" alt="Brincos de Ouro 18k">
+                    <h3>Pulseiras Masculinas Romanel</h3>
+                    <p class="preco">R$ 499,90</p>
+                    <button class="btn btn-adicionar-carrinho" data-produto="Pulseiras Masculinas Romanel" data-preco="499.90" data-imagem="assets/images/brinco.jpg">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="depoimentos">
+        <div class="container">
+            <h2>O Que Nossas Clientes Dizem</h2>
+            <div class="depoimentos-grid">
+                <div class="depoimento-card">
+                    <div class="avaliacao">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Adorei meu colar de pérolas! A qualidade é excelente e o atendimento foi impecável."</p>
+                    <h4>- Ana Clara</h4>
+                </div>
+                <div class="depoimento-card">
+                    <div class="avaliacao">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Os produtos de beleza são de alta qualidade e superaram minhas expectativas."</p>
+                    <h4>- Juliana Santos</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Nós -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2>Sobre Nós</h2>
+            <p>A Nilda moda fashion nasceu da paixão por beleza e elegância. Nossa missão é oferecer produtos de alta qualidade que realcem a beleza natural de cada mulher, com jóias exclusivas e cosméticos selecionados.</p>
+            <p>Todos os nossos produtos são cuidadosamente selecionados e testados para garantir a satisfação de nossas clientes.</p>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Receba Nossas Ofertas</h2>
+            <form id="form-newsletter">
+                <input type="email" placeholder="Seu melhor e-mail" required>
+                <button type="submit" class="btn">Assinar</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <div class="contato-grid">
+                <div class="contato-info">
+                    <p><i class="fas fa-phone"></i> (91) 98366-8662</p>
+                    <p><i class="fas fa-envelope"></i> nildafarias771@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Belém - PA</p>
+                    <div class="redes-sociais">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="https://br.pinterest.com/#login"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <form id="form-contato">
+                    <input type="text" placeholder="Seu Nome" required>
+                    <input type="email" placeholder="Seu E-mail" required>
+                    <textarea placeholder="Sua Mensagem" required></textarea>
+                    <button type="submit" class="btn">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <div class="footer-col">
+                <h3>Nildara</h3>
+                <p>moda fashion</p>
+            </div>
+            <div class="footer-col">
+                <h3>Links Rápidos</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="carrinho.html">Carrinho</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Formas de Pagamento</h3>
+                <div class="pagamentos">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fas fa-barcode"></i>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 Nildara moda fashion. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Modal de Confirmação -->
+    <div id="modal-carrinho" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h3>Produto Adicionado!</h3>
+            <p>O produto foi adicionado ao carrinho com sucesso.</p>
+            <div class="modal-buttons">
+                <button class="btn btn-continuar">Continuar Comprando</button>
+                <a href="carrinho.html" class="btn btn-ver-carrinho">Ver Carrinho</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

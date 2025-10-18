@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - Nilda moda fashion</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Botão do WhatsApp -->
+    <a href="https://wa.me/5591983668662?text=Olá,%20gostaria%20de%20informações%20sobre%20seus%20produtos%20de%20beleza%20e%20jóias" class="whatsapp-button" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Nilda</h1>
+                <p>moda fashion</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="produtos.html" class="active">Produtos</a></li>
+                    <li><a href="index.html#sobre">Sobre Nós</a></li>
+                    <li><a href="index.html#contato">Contato</a></li>
+                    <li>
+                        <a href="carrinho.html" class="carrinho-link">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="carrinho-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Banner Produtos -->
+    <section class="hero produtos-hero">
+        <div class="container">
+            <h2>Nossos Produtos</h2>
+            <p>Descubra nossa coleção completa de jóias, perfumes e maquiagens</p>
+        </div>
+    </section>
+
+    <!-- Filtros de Categorias -->
+    <section class="filtros">
+        <div class="container">
+            <div class="filtros-buttons">
+                <button class="filtro-btn active" data-categoria="todos">Todos os Produtos</button>
+                <button class="filtro-btn" data-categoria="joias">Jóias</button>
+                <button class="filtro-btn" data-categoria="perfumes">Perfumes</button>
+                <button class="filtro-btn" data-categoria="maquiagem">Maquiagem</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Todos os Produtos -->
+    <section class="produtos-todos">
+        <div class="container">
+            <!-- Jóias -->
+            <div class="categoria-section" id="joias">
+                <h2 class="categoria-titulo">Jóias Exclusivas</h2>
+                <div class="produtos-grid">
+                    <!-- Colar 1 -->
+                    <div class="produto-card" data-categoria="joias">
+                        <img src="assets/images/colar-dourado.jpg" alt="Colar Dourado Elegante">
+                        <h3>Colar Dourado Elegante</h3>
+                        <p class="descricao">Colar em banho de ouro 18k com pingente cristal</p>
+                        <p class="preco">R$ 189,90</p>
+                        <button class="btn btn-adicionar-carrinho" 
+                                data-produto="Colar Dourado Elegante" 
+                                data-preco="189.90" 
+                                data-imagem="assets/images/colar-dourado.jpg">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <!-- Pulseira 1 -->
+                    <div class="produto-card" data-categoria="joias">
+                        <img src="assets/images/pulseira-prata.jpg" alt="Pulseira de Prata">
+                        <h3>Pulseira de Prata 925</h3>
+                        <p class="descricao">Pulseira em prata 925 com detalhes em zirconia</p>
+                        <p class="preco">R$ 159,90</p>
+                        <button class="btn btn-adicionar-carrinho" 
+                                data-produto="Pulseira de Prata 925" 
+                                data-preco="159.90" 
+                                data-imagem="assets/images/pulseira-prata.jpg">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <!-- Brincos -->
+                    <div class="produto-card" data-categoria="joias">
+                        <img src="assets/images/brincos-perola.jpg" alt="Brincos de Pérola">
+                        <h3>Brincos de Pérola Natural</h3>
+                        <p class="descricao">Brincos em ouro 18k com pérolas naturais</p>
+                        <p class="preco">R$ 229,90</p>
+                        <button class="btn btn-adicionar-carrinho" 
+                                data-produto="Brincos de Pérola Natural" 
+                                data-preco="229.90" 
+                                data-imagem="assets/images/brincos-perola.jpg">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <!-- Anel -->
+                    <div class="produto-card" data-categoria="joias">
+                        <img src="assets/images/anel-diamante.jpg" alt="Anel com Diamante">
+                        <h3>Anel Solitário Diamante</h3>
+                        <p class="descricao">Anel em ouro 18k com diamante 0.25ct</p>
+                        <p class="preco">R$ 899,90</p>
+                        <button class="btn btn-adicionar-carrinho" 
+                                data-produto="Anel Solitário Diamante" 
+                                data-preco="899.90" 
+                                data-imagem="assets/images/anel-diamante.jpg">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <!-- Conjunto -->
+                    <div class="produto-card" data-categoria="joias">
+                        <img src="assets/images/conjunto-joias.jpg" alt="Conjunto Completo">
+                        <h3>Conjunto Coração</h3>
+                        <p class="descricao">Conjunto colar, brinco e anel banho de ouro</p>
+                        <p class="preco">R$ 349,90</p>
+                        <button class="btn btn-adicionar-carrinho" 
+                                data-produto="Conjunto Coração" 
+                                data-preco="349.90" 
+                                data-imagem="assets/images/conjunto-joias.jpg">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <!-- Cordão Masculino -->
+                    <div class="produto-card" data-categoria="joias">
+                        <img src="assets/images/cordao-masculino.jpg" alt="Cordão Masculino">
+                        <h3>Cordão Masculino Aço</h3>
+                        <p class="descricao">Cordão em aço inox 50cm com pingente</p>
+                        <p class="preco">R$ 129,90</p>
+                        <button class="btn btn-adicionar-carrinho" 
+                                data-produto="Cordão Masculino Aço" 
+                                data-preco="129.90" 
+                                data-imagem="assets/images/cordao-masculino.jpg">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Perfumes -->
+            <div class="categoria-section" id="perfumes">
+                <h2 class="categoria-titulo">Perfumes Importados</h2>
+                <div class="produtos-grid">
+                    <!-- Perfume 1 -->
+                    <div class="produto-card" data-categoria="perfumes">
+                        <img src="assets/images/perfume-floral.jpg" alt="Perfume Floral">
+                        <h3>Essência Floral</h3>
+                        <p class="descricao">Perfume feminino 100ml - notas florais e amadeiradas</p>
+                        <p class="preco">R$ 149,90</p>
+                        <button class="btn btn-adicionar-carrinho" 
+                                data-produto="Essência Floral" 
+                                data-preco="149.90" 
+                                data-imagem="assets/images/perfume-floral.jpg">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <!-- Perfume 2 -->
+                    <div class="produto-card" data-categoria="perfumes">
+                        <img src="assets/images/perfume-masculino.jpg" alt="Perfume Masculino">
+                        <h3>Noite de Verão</h3>
+                        <p class="descricao">Perfume masculino 100ml - fragrância fresca e intensa</p>
+                        <p class="preco">R$ 169,90</p>
+                        <button class="btn btn-adicionar-carrinho" 
+                                data-produto="Noite de Verão" 
+                                data-preco="169.90" 
+                                data-imagem="assets/images/perfume-masculino.jpg">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <!-- Perfume 3 -->
+                    <div class="produto-card" data-categoria="perfumes">
+                        <img src="assets/images/perfume-luxo.jpg" alt="Perfume Luxury">
+                        <h3>Luxury Gold</h3>
+                        <p class="descricao">Perfume premium 50ml - edição limitada</p>
+                        <p class="preco">R$ 299,90</p>
+                        <button class="btn btn-adicionar-carrinho" 
+                                data-produto="Luxury Gold" 
+                                data-preco="299.90" 
+                                data-imagem="assets/images/perfume-luxo.jpg">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <!-- Perfume 4 -->
+                    <div class="produto-card" data-categoria="perfumes">
+                        <img src="assets/images/perfume-doce.jpg" alt="Perfume Doce">
+                        <h3>Doce Encanto</h3>
+                        <p class="descricao">Perfume 75ml - notas doces de baunilha e caramelo</p>
+                        <p class="preco">R$ 139,90</p>
+                        <button class="btn btn-adicionar-carrinho" 
+                                data-produto="Doce Encanto" 
+                                data-preco="139.90" 
+                                data-imagem="assets/images/perfume-doce.jpg">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <!-- Kit Perfumes -->
+                    <div class="produto-card" data-categoria="perfumes">
+                        <img src="assets/images/kit-perfumes.jpg" alt="Kit Perfumes">
+                        <h3>Kit 3 Perfumes</h3>
+                        <p class="descricao">Kit com 3 perfumes 30ml cada - variedade de fragrâncias</p>
+                        <p class="preco">R$ 199,90</p>
+                        <button class="btn btn-adicionar-carrinho" 
+                                data-produto="Kit 3 Perfumes" 
+                                data-preco="199.90" 
+                                data-imagem="assets/images/kit-perfumes.jpg">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <!-- Perfume Unissex -->
+                    <div class="produto-card" data-categoria="perfumes">
+                        <img src="assets/images/perfume-unissex.jpg" alt="Perfume Unissex">
+                        <h3>Aura Natural</h3>
+                        <p class="descricao">Perfume unissex 100ml - fragrância suave e duradoura</p>
+                        <p class="preco">R$ 179,90</p>
+                        <button class="btn btn-adicionar-carrinho" 
+                                data-produto="Aura Natural" 
+                                data-preco="179.90" 
+                                data-imagem="assets/images/perfume-unissex.jpg">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Maquiagem -->
+            <div class="categoria-section" id="maquiagem">
+                <h2 class="categoria-titulo">Maquiagens Profissionais</h2>
+                <div class="produtos-grid">
+                    <!-- Base -->
+                    <div class="produto-card" data-categoria="maquiagem">
+                        <img src="assets/images/base-liquida.jpg" alt="Base Líquida">
+                        <h3>Base Líquida HD</h3>
+                        <p class="descricao">Base de alta cobertura 30ml - vários tons</p>
+                        <p class="preco">R$ 79,90</p>
+                        <button class="btn btn-adicionar-carrinho" 
+                                data-produto="Base Líquida HD" 
+                                data-preco="79.90" 
+                                data-imagem="assets/images/base-liquida.jpg">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <!-- Paleta de Sombras -->
+                    <div class="produto-card" data-categoria="maquiagem">
+                        <img src="assets/images/paleta-sombras.jpg" alt="Paleta de Sombras">
+                        <h3>Paleta Nude 12 cores</h3>
+                        <p class="descricao">Paleta de sombras matte e glitter - tons neutros</p>
+                        <p class="preco">R$ 129,90</p>
+                        <button class="btn btn-adicionar-carrinho" 
+                                data-produto="Paleta Nude 12 cores" 
+                                data-preco="129.90" 
+                                data-imagem="assets/images/paleta-sombras.jpg">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <!-- Batom -->
+                    <div class="produto-card" data-categoria="maquiagem">
+                        <img src="assets/images/kit-batom.jpg" alt="Kit Batons">
+                        <h3>Kit 5 Batons Líquidos</h3>
+                        <p class="descricao">Kit com 5 batons matte - cores variadas</p>
+                        <p class="preco">R$ 89,90</p>
+                        <button class="btn btn-adicionar-carrinho" 
+                                data-produto="Kit 5 Batons Líquidos" 
+                                data-preco="89.90" 
+                                data-imagem="assets/images/kit-batom.jpg">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <!-- Máscara de Cílios -->
+                    <div class="produto-card" data-categoria="maquiagem">
+                        <img src="assets/images/mascara-cilios.jpg" alt="Máscara de Cílios">
+                        <h3>Máscara Alongadora</h3>
+                        <p class="descricao">Máscara para cílios alonga e define - prova d'água</p>
+                        <p class="preco">R$ 49,90</p>
+                        <button class="btn btn-adicionar-carrinho" 
+                                data-produto="Máscara Alongadora" 
+                                data-preco="49.90" 
+                                data-imagem="assets/images/mascara-cilios.jpg">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <!-- Kit Maquiagem Completo -->
+                    <div class="produto-card" data-categoria="maquiagem">
+                        <img src="assets/images/kit-maquiagem-completo.jpg" alt="Kit Maquiagem Completo">
+                        <h3>Kit Maquiagem Profissional</h3>
+                        <p class="descricao">Kit completo com 15 itens - ideal para profissionais</p>
+                        <p class="preco">R$ 299,90</p>
+                        <button class="btn btn-adicionar-carrinho" 
+                                data-produto="Kit Maquiagem Profissional" 
+                                data-preco="299.90" 
+                                data-imagem="assets/images/kit-maquiagem-completo.jpg">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+
+                    <!-- Iluminador -->
+                    <div class="produto-card" data-categoria="maquiagem">
+                        <img src="assets/images/iluminador.jpg" alt="Iluminador Líquido">
+                        <h3>Iluminador Líquido</h3>
+                        <p class="descricao">Iluminador 15ml - efeito glow natural</p>
+                        <p class="preco">R$ 59,90</p>
+                        <button class="btn btn-adicionar-carrinho" 
+                                data-produto="Iluminador Líquido" 
+                                data-preco="59.90" 
+                                data-imagem="assets/images/iluminador.jpg">
+                            Adicionar ao Carrinho
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Receba Novidades dos Produtos</h2>
+            <form id="form-newsletter-produtos">
+                <input type="email" placeholder="Seu melhor e-mail" required>
+                <button type="submit" class="btn">Assinar</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <div class="footer-col">
+                <h3>Nildara</h3>
+                <p>moda fashion</p>
+            </div>
+            <div class="footer-col">
+                <h3>Categorias</h3>
+                <ul>
+                    <li><a href="#joias">Jóias</a></li>
+                    <li><a href="#perfumes">Perfumes</a></li>
+                    <li><a href="#maquiagem">Maquiagem</a></li>
+                    <li><a href="#ofertas">Ofertas</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Links Rápidos</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="index.html#sobre">Sobre Nós</a></li>
+                    <li><a href="index.html#contato">Contato</a></li>
+                    <li><a href="carrinho.html">Carrinho</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Formas de Pagamento</h3>
+                <div class="pagamentos">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fas fa-barcode"></i>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 Nildara moda fashion. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Modal de Confirmação -->
+    <div id="modal-carrinho" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h3>Produto Adicionado!</h3>
+            <p>O produto foi adicionado ao carrinho com sucesso.</p>
+            <div class="modal-buttons">
+                <button class="btn btn-continuar">Continuar Comprando</button>
+                <a href="carrinho.html" class="btn btn-ver-carrinho">Ver Carrinho</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
